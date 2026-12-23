@@ -69,6 +69,19 @@ def main() -> int:
     foreign = router.route_many([r["text"] for r in english])
     line("What it means, in English", english, foreign, accuracy(english, foreign))
 
+    print("\n| | Right | Wrong actions | Phrases that need the LLM |\n| --- | ---: | ---: | ---: |")
+    for path in sorted((ROOT / "results").glob("*.json")):
+        llm = json.loads(path.read_text("utf-8"))
+        alone = [Decision(llm["answers"][t], 1.0, llm["answers"][t] == OTHER, False) for t in texts]
+        together = [o if d.to_llm else d for d, o in zip(decisions, alone, strict=True)]
+        for name, found, asked in (
+            (f"{llm['model']} alone", alone, len(test)),
+            (f"Router, then {llm['model']}", together, sum(d.to_llm for d in decisions)),
+        ):
+            print(
+                f"| {name} | {accuracy(test, found):.1%} | {score(test, found)['wrong_n']} | {asked} of {len(test)} |"
+            )
+
     low, high = interval(test, decisions, by_rules)
     print(f"\nAgainst the rules: {low:+.0%} to {high:+.0%} commands done (95%).")
     p = router.probabilities(texts)
