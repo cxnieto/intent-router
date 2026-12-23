@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "intent-router"
+version = "0.1.0"
+description = "Decides in milliseconds whether a voice command is a known action or needs a language model."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Christian Xavier Nieto" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "onnxruntime>=1.18", "tokenizers>=0.19,<1"]
+keywords = ["intent-classification", "llm", "routing", "calibration", "embeddings", "spanish"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+intent-router = "intent_router.cli:main"
+
+[project.urls]
+Repository = "https://github.com/cxnieto/intent-router"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/intent_router"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
