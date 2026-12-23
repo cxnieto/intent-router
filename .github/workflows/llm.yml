@@ -21,7 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: curl -fsSL https://ollama.com/install.sh | sh
-      - run: timeout 60 sh -c "until ollama list; do sleep 1; done"
+      - run: |
+          ollama list || nohup ollama serve > /dev/null 2>&1 &
+          timeout 60 sh -c "until ollama list 2> /dev/null; do sleep 1; done"
       - run: ollama pull "$MODEL"
       - run: python3 evals/llm_baseline.py "$MODEL"
       - run: cat evals/results/*.json
