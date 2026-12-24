@@ -1,0 +1,1779 @@
+{
+ "machine": "x86_64",
+ "cv_accuracy": 0.8445378151260504,
+ "threshold": 0.9,
+ "test": {
+  "p50_ms": 2.2,
+  "decisions": [
+   {
+    "text": "tírame el discord ahí",
+    "intent": "open_app",
+    "got": "close_app",
+    "confidence": 0.3108,
+    "to_llm": true
+   },
+   {
+    "text": "necesito la calculadora un momento",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.2461,
+    "to_llm": true
+   },
+   {
+    "text": "ponme a correr blender",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.3792,
+    "to_llm": true
+   },
+   {
+    "text": "abre el whatsapp de escritorio",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.8018,
+    "to_llm": true
+   },
+   {
+    "text": "échame a andar el steam",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.3759,
+    "to_llm": true
+   },
+   {
+    "text": "abrir paint",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.9965,
+    "to_llm": false
+   },
+   {
+    "text": "chao con el chrome",
+    "intent": "close_app",
+    "got": "close_app",
+    "confidence": 0.526,
+    "to_llm": true
+   },
+   {
+    "text": "ya cierra eso de word",
+    "intent": "close_app",
+    "got": "close_app",
+    "confidence": 0.9608,
+    "to_llm": false
+   },
+   {
+    "text": "mátame el discord que me distrae",
+    "intent": "close_app",
+    "got": "remember",
+    "confidence": 0.5619,
+    "to_llm": true
+   },
+   {
+    "text": "saca el spotify de ahí",
+    "intent": "close_app",
+    "got": "screenshot",
+    "confidence": 0.5776,
+    "to_llm": true
+   },
+   {
+    "text": "cierra la aplicación que está abierta",
+    "intent": "close_app",
+    "got": "close_app",
+    "confidence": 0.9715,
+    "to_llm": false
+   },
+   {
+    "text": "bye steam, ciérralo",
+    "intent": "close_app",
+    "got": "close_app",
+    "confidence": 0.9795,
+    "to_llm": false
+   },
+   {
+    "text": "métete a la página de itch.io",
+    "intent": "open_url",
+    "got": "open_url",
+    "confidence": 0.9962,
+    "to_llm": false
+   },
+   {
+    "text": "quiero entrar a stackoverflow.com",
+    "intent": "open_url",
+    "got": "open_url",
+    "confidence": 0.9543,
+    "to_llm": false
+   },
+   {
+    "text": "ponme la web de la uip",
+    "intent": "open_url",
+    "got": "open_url",
+    "confidence": 0.9992,
+    "to_llm": false
+   },
+   {
+    "text": "abre outlook punto com",
+    "intent": "open_url",
+    "got": "open_app",
+    "confidence": 0.9073,
+    "to_llm": false
+   },
+   {
+    "text": "vamos a la página de epic games",
+    "intent": "open_url",
+    "got": "open_url",
+    "confidence": 0.9115,
+    "to_llm": false
+   },
+   {
+    "text": "ábreme el sitio de canva",
+    "intent": "open_url",
+    "got": "open_url",
+    "confidence": 0.8977,
+    "to_llm": true
+   },
+   {
+    "text": "búscame a cómo está el euro",
+    "intent": "web_search",
+    "got": "other",
+    "confidence": 0.7691,
+    "to_llm": true
+   },
+   {
+    "text": "mira en google qué películas estrenan",
+    "intent": "web_search",
+    "got": "web_search",
+    "confidence": 0.9489,
+    "to_llm": false
+   },
+   {
+    "text": "averíguame quién es el alcalde",
+    "intent": "web_search",
+    "got": "other",
+    "confidence": 0.798,
+    "to_llm": true
+   },
+   {
+    "text": "quiero que busques ofertas de monitores en internet",
+    "intent": "web_search",
+    "got": "web_search",
+    "confidence": 0.9778,
+    "to_llm": false
+   },
+   {
+    "text": "dale una googleada a los síntomas de la gripe",
+    "intent": "web_search",
+    "got": "web_search",
+    "confidence": 0.6914,
+    "to_llm": true
+   },
+   {
+    "text": "busca letras de canciones de rubén blades",
+    "intent": "web_search",
+    "got": "web_search",
+    "confidence": 0.91,
+    "to_llm": false
+   },
+   {
+    "text": "dónde quedó el documento de la beca",
+    "intent": "search_files",
+    "got": "search_files",
+    "confidence": 0.9724,
+    "to_llm": false
+   },
+   {
+    "text": "mira a ver si encuentras el pdf del recibo",
+    "intent": "search_files",
+    "got": "search_files",
+    "confidence": 0.9485,
+    "to_llm": false
+   },
+   {
+    "text": "búscame en la compu la carpeta de fotos",
+    "intent": "search_files",
+    "got": "search_files",
+    "confidence": 0.9336,
+    "to_llm": false
+   },
+   {
+    "text": "no encuentro el archivo del examen, ubícalo",
+    "intent": "search_files",
+    "got": "search_files",
+    "confidence": 0.9754,
+    "to_llm": false
+   },
+   {
+    "text": "rastrea el word de la monografía",
+    "intent": "search_files",
+    "got": "search_files",
+    "confidence": 0.9655,
+    "to_llm": false
+   },
+   {
+    "text": "qué se hizo el archivo de ayer, búscalo",
+    "intent": "search_files",
+    "got": "other",
+    "confidence": 0.6054,
+    "to_llm": true
+   },
+   {
+    "text": "será que llueve ahorita",
+    "intent": "weather",
+    "got": "weather",
+    "confidence": 0.9082,
+    "to_llm": false
+   },
+   {
+    "text": "cómo pinta el día allá afuera",
+    "intent": "weather",
+    "got": "other",
+    "confidence": 0.8072,
+    "to_llm": true
+   },
+   {
+    "text": "está haciendo mucho calor en santiago",
+    "intent": "weather",
+    "got": "weather",
+    "confidence": 0.9866,
+    "to_llm": false
+   },
+   {
+    "text": "me llevo sombrilla o no",
+    "intent": "weather",
+    "got": "remember",
+    "confidence": 0.5742,
+    "to_llm": true
+   },
+   {
+    "text": "cómo amanece mañana el tiempo",
+    "intent": "weather",
+    "got": "weather",
+    "confidence": 0.9322,
+    "to_llm": false
+   },
+   {
+    "text": "a cuántos grados estamos",
+    "intent": "weather",
+    "got": "weather",
+    "confidence": 0.7588,
+    "to_llm": true
+   },
+   {
+    "text": "ponle más duro",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.9812,
+    "to_llm": false
+   },
+   {
+    "text": "casi no se escucha",
+    "intent": "volume_up",
+    "got": "mute",
+    "confidence": 0.7596,
+    "to_llm": true
+   },
+   {
+    "text": "dale más arriba al sonido",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.9726,
+    "to_llm": false
+   },
+   {
+    "text": "súbele un chin",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.6534,
+    "to_llm": true
+   },
+   {
+    "text": "échale volumen",
+    "intent": "volume_up",
+    "got": "volume_down",
+    "confidence": 0.4309,
+    "to_llm": true
+   },
+   {
+    "text": "más recio",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.7698,
+    "to_llm": true
+   },
+   {
+    "text": "ta muy duro, bájale",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.563,
+    "to_llm": true
+   },
+   {
+    "text": "un poquito menos de volumen",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.9912,
+    "to_llm": false
+   },
+   {
+    "text": "ponlo suavecito",
+    "intent": "volume_down",
+    "got": "sleep_pc",
+    "confidence": 0.3497,
+    "to_llm": true
+   },
+   {
+    "text": "me va a dejar sordo, baja eso",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.9356,
+    "to_llm": false
+   },
+   {
+    "text": "bájale dos rayitas",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.3355,
+    "to_llm": true
+   },
+   {
+    "text": "menos fuerte por favor",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.8582,
+    "to_llm": true
+   },
+   {
+    "text": "pónmelo en cuarenta",
+    "intent": "volume_set",
+    "got": "close_app",
+    "confidence": 0.1959,
+    "to_llm": true
+   },
+   {
+    "text": "volumen a setenta por ciento",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.9955,
+    "to_llm": false
+   },
+   {
+    "text": "déjalo en 5 de volumen",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.9986,
+    "to_llm": false
+   },
+   {
+    "text": "que el sonido esté a la mitad",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.57,
+    "to_llm": true
+   },
+   {
+    "text": "el audio al cien por ciento",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.8641,
+    "to_llm": true
+   },
+   {
+    "text": "fija el volumen en doce",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.9775,
+    "to_llm": false
+   },
+   {
+    "text": "cállalo",
+    "intent": "mute",
+    "got": "other",
+    "confidence": 0.5804,
+    "to_llm": true
+   },
+   {
+    "text": "que no suene nada",
+    "intent": "mute",
+    "got": "media_pause",
+    "confidence": 0.4411,
+    "to_llm": true
+   },
+   {
+    "text": "quítale el audio",
+    "intent": "mute",
+    "got": "mute",
+    "confidence": 0.6061,
+    "to_llm": true
+   },
+   {
+    "text": "modo silencioso",
+    "intent": "mute",
+    "got": "mute",
+    "confidence": 0.9966,
+    "to_llm": false
+   },
+   {
+    "text": "shhh, sin ruido la pc",
+    "intent": "mute",
+    "got": "mute",
+    "confidence": 0.8239,
+    "to_llm": true
+   },
+   {
+    "text": "apágale el sonido a esto",
+    "intent": "mute",
+    "got": "mute",
+    "confidence": 0.7399,
+    "to_llm": true
+   },
+   {
+    "text": "esa no, la que sigue",
+    "intent": "media_next",
+    "got": "media_next",
+    "confidence": 0.981,
+    "to_llm": false
+   },
+   {
+    "text": "cámbiala",
+    "intent": "media_next",
+    "got": "web_search",
+    "confidence": 0.143,
+    "to_llm": true
+   },
+   {
+    "text": "pásale a otra",
+    "intent": "media_next",
+    "got": "media_next",
+    "confidence": 0.9194,
+    "to_llm": false
+   },
+   {
+    "text": "dale next",
+    "intent": "media_next",
+    "got": "media_play",
+    "confidence": 0.4948,
+    "to_llm": true
+   },
+   {
+    "text": "no quiero esta canción, otra",
+    "intent": "media_next",
+    "got": "media_next",
+    "confidence": 0.9868,
+    "to_llm": false
+   },
+   {
+    "text": "skip",
+    "intent": "media_next",
+    "got": "media_play",
+    "confidence": 0.7984,
+    "to_llm": true
+   },
+   {
+    "text": "esa de atrás ponla de nuevo",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.8074,
+    "to_llm": true
+   },
+   {
+    "text": "devuélvela a la que estaba antes",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.9977,
+    "to_llm": false
+   },
+   {
+    "text": "échale para atrás una canción",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.9451,
+    "to_llm": false
+   },
+   {
+    "text": "la de antes estaba mejor, ponla",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.5125,
+    "to_llm": true
+   },
+   {
+    "text": "regrésate a la otra canción",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.7121,
+    "to_llm": true
+   },
+   {
+    "text": "pon la pista de antes",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.9993,
+    "to_llm": false
+   },
+   {
+    "text": "párale ahí a la música",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.9211,
+    "to_llm": false
+   },
+   {
+    "text": "aguanta la canción",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.3211,
+    "to_llm": true
+   },
+   {
+    "text": "stop a la música",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.7135,
+    "to_llm": true
+   },
+   {
+    "text": "espérate, pausa eso",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.8808,
+    "to_llm": true
+   },
+   {
+    "text": "detenme el video",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.9873,
+    "to_llm": false
+   },
+   {
+    "text": "para un momento lo que suena",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.849,
+    "to_llm": true
+   },
+   {
+    "text": "síguele con la música",
+    "intent": "media_play",
+    "got": "media_play",
+    "confidence": 0.9591,
+    "to_llm": false
+   },
+   {
+    "text": "ya, que continúe el video",
+    "intent": "media_play",
+    "got": "media_pause",
+    "confidence": 0.7583,
+    "to_llm": true
+   },
+   {
+    "text": "ponle play otra vez",
+    "intent": "media_play",
+    "got": "media_play",
+    "confidence": 0.9803,
+    "to_llm": false
+   },
+   {
+    "text": "arranca la música de nuevo",
+    "intent": "media_play",
+    "got": "media_play",
+    "confidence": 0.7064,
+    "to_llm": true
+   },
+   {
+    "text": "despausa",
+    "intent": "media_play",
+    "got": "media_pause",
+    "confidence": 0.6399,
+    "to_llm": true
+   },
+   {
+    "text": "sigue reproduciendo",
+    "intent": "media_play",
+    "got": "media_play",
+    "confidence": 0.9998,
+    "to_llm": false
+   },
+   {
+    "text": "tírale una foto a la pantalla",
+    "intent": "screenshot",
+    "got": "screenshot",
+    "confidence": 0.9852,
+    "to_llm": false
+   },
+   {
+    "text": "necesito un pantallazo de esto",
+    "intent": "screenshot",
+    "got": "screenshot",
+    "confidence": 0.9569,
+    "to_llm": false
+   },
+   {
+    "text": "hazme un print screen",
+    "intent": "screenshot",
+    "got": "screenshot",
+    "confidence": 0.5293,
+    "to_llm": true
+   },
+   {
+    "text": "captúrame lo que tengo abierto",
+    "intent": "screenshot",
+    "got": "remember",
+    "confidence": 0.2453,
+    "to_llm": true
+   },
+   {
+    "text": "guarda la imagen de lo que está en pantalla",
+    "intent": "screenshot",
+    "got": "screenshot",
+    "confidence": 0.6496,
+    "to_llm": true
+   },
+   {
+    "text": "sácame un screenshot",
+    "intent": "screenshot",
+    "got": "screenshot",
+    "confidence": 0.9996,
+    "to_llm": false
+   },
+   {
+    "text": "qué me está saliendo aquí en la pantalla",
+    "intent": "look_screen",
+    "got": "look_screen",
+    "confidence": 0.9996,
+    "to_llm": false
+   },
+   {
+    "text": "échale un ojo a mi pantalla",
+    "intent": "look_screen",
+    "got": "screenshot",
+    "confidence": 0.4605,
+    "to_llm": true
+   },
+   {
+    "text": "léeme eso que salió",
+    "intent": "look_screen",
+    "got": "look_screen",
+    "confidence": 0.752,
+    "to_llm": true
+   },
+   {
+    "text": "qué es ese aviso que apareció en la ventana",
+    "intent": "look_screen",
+    "got": "look_screen",
+    "confidence": 0.9749,
+    "to_llm": false
+   },
+   {
+    "text": "puedes ver lo que tengo en pantalla",
+    "intent": "look_screen",
+    "got": "look_screen",
+    "confidence": 0.9991,
+    "to_llm": false
+   },
+   {
+    "text": "dime qué dice ese error",
+    "intent": "look_screen",
+    "got": "look_screen",
+    "confidence": 0.7441,
+    "to_llm": true
+   },
+   {
+    "text": "qué horas tenemos",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.993,
+    "to_llm": false
+   },
+   {
+    "text": "ya qué hora es",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.9992,
+    "to_llm": false
+   },
+   {
+    "text": "dame la hora porfa",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.9759,
+    "to_llm": false
+   },
+   {
+    "text": "me puedes decir la hora",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.9452,
+    "to_llm": false
+   },
+   {
+    "text": "cómo vamos de hora",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.9676,
+    "to_llm": false
+   },
+   {
+    "text": "tienes hora",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.9989,
+    "to_llm": false
+   },
+   {
+    "text": "a qué fecha estamos",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.9999,
+    "to_llm": false
+   },
+   {
+    "text": "qué día es este",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.9739,
+    "to_llm": false
+   },
+   {
+    "text": "hoy es qué día",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.9984,
+    "to_llm": false
+   },
+   {
+    "text": "recuérdame qué fecha es hoy",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.9376,
+    "to_llm": false
+   },
+   {
+    "text": "qué número es hoy del mes",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.8485,
+    "to_llm": true
+   },
+   {
+    "text": "estamos en jueves o viernes",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.9587,
+    "to_llm": false
+   },
+   {
+    "text": "grábate que mi cumpleaños es en mayo",
+    "intent": "remember",
+    "got": "remember",
+    "confidence": 0.644,
+    "to_llm": true
+   },
+   {
+    "text": "para que sepas, no como mariscos, recuérdalo",
+    "intent": "remember",
+    "got": "remember",
+    "confidence": 0.769,
+    "to_llm": true
+   },
+   {
+    "text": "ten en mente que trabajo desde casa",
+    "intent": "remember",
+    "got": "other",
+    "confidence": 0.495,
+    "to_llm": true
+   },
+   {
+    "text": "guarda que mi jefe se llama rogelio",
+    "intent": "remember",
+    "got": "remember",
+    "confidence": 0.9143,
+    "to_llm": false
+   },
+   {
+    "text": "que te quede claro que prefiero el tema oscuro, memorízalo",
+    "intent": "remember",
+    "got": "remember",
+    "confidence": 0.9969,
+    "to_llm": false
+   },
+   {
+    "text": "acuérdate que tengo dos gatos",
+    "intent": "remember",
+    "got": "other",
+    "confidence": 0.5059,
+    "to_llm": true
+   },
+   {
+    "text": "échame un aviso en quince minutos",
+    "intent": "reminder",
+    "got": "reminder",
+    "confidence": 0.9986,
+    "to_llm": false
+   },
+   {
+    "text": "que no se me pase la pastilla de las ocho, avísame",
+    "intent": "reminder",
+    "got": "remember",
+    "confidence": 0.6891,
+    "to_llm": true
+   },
+   {
+    "text": "dentro de una hora me dices que salga",
+    "intent": "reminder",
+    "got": "reminder",
+    "confidence": 0.7691,
+    "to_llm": true
+   },
+   {
+    "text": "ponme el despertador a las seis",
+    "intent": "reminder",
+    "got": "reminder",
+    "confidence": 0.9939,
+    "to_llm": false
+   },
+   {
+    "text": "mañana temprano recuérdame pagar la luz",
+    "intent": "reminder",
+    "got": "reminder",
+    "confidence": 0.9659,
+    "to_llm": false
+   },
+   {
+    "text": "alarma en tres minutos",
+    "intent": "reminder",
+    "got": "reminder",
+    "confidence": 0.9936,
+    "to_llm": false
+   },
+   {
+    "text": "escríbeme ahí ya voy llegando",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9726,
+    "to_llm": false
+   },
+   {
+    "text": "pon en el texto saludos cordiales",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9775,
+    "to_llm": false
+   },
+   {
+    "text": "teclea hola a todos",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9195,
+    "to_llm": false
+   },
+   {
+    "text": "ve escribiendo lo que te dicto",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9924,
+    "to_llm": false
+   },
+   {
+    "text": "escribe en la barra panamá oeste",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9744,
+    "to_llm": false
+   },
+   {
+    "text": "digita cero cinco siete",
+    "intent": "type_text",
+    "got": "volume_set",
+    "confidence": 0.4382,
+    "to_llm": true
+   },
+   {
+    "text": "ya me voy, apágala",
+    "intent": "power_off",
+    "got": "power_off",
+    "confidence": 0.8471,
+    "to_llm": true
+   },
+   {
+    "text": "apaga esta vaina",
+    "intent": "power_off",
+    "got": "power_off",
+    "confidence": 0.9906,
+    "to_llm": false
+   },
+   {
+    "text": "puedes apagarte ya",
+    "intent": "power_off",
+    "got": "power_off",
+    "confidence": 0.9989,
+    "to_llm": false
+   },
+   {
+    "text": "dale off a la computadora",
+    "intent": "power_off",
+    "got": "lock_pc",
+    "confidence": 0.5081,
+    "to_llm": true
+   },
+   {
+    "text": "me voy a dormir, apaga la máquina",
+    "intent": "power_off",
+    "got": "power_off",
+    "confidence": 0.7899,
+    "to_llm": true
+   },
+   {
+    "text": "quiero que apagues la laptop",
+    "intent": "power_off",
+    "got": "power_off",
+    "confidence": 0.9976,
+    "to_llm": false
+   },
+   {
+    "text": "dale un reset a la compu",
+    "intent": "restart",
+    "got": "sleep_pc",
+    "confidence": 0.6169,
+    "to_llm": true
+   },
+   {
+    "text": "vuelve a prender la pc desde cero",
+    "intent": "restart",
+    "got": "restart",
+    "confidence": 0.927,
+    "to_llm": false
+   },
+   {
+    "text": "reiníciame esto",
+    "intent": "restart",
+    "got": "media_next",
+    "confidence": 0.4419,
+    "to_llm": true
+   },
+   {
+    "text": "la pc está pegada, reiníciala",
+    "intent": "restart",
+    "got": "restart",
+    "confidence": 0.7527,
+    "to_llm": true
+   },
+   {
+    "text": "necesito un reinicio del windows",
+    "intent": "restart",
+    "got": "restart",
+    "confidence": 0.9924,
+    "to_llm": false
+   },
+   {
+    "text": "reboot por favor",
+    "intent": "restart",
+    "got": "restart",
+    "confidence": 0.9556,
+    "to_llm": false
+   },
+   {
+    "text": "qué tal te va",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.4701,
+    "to_llm": true
+   },
+   {
+    "text": "échame un cuento corto",
+    "intent": "other",
+    "got": "type_text",
+    "confidence": 0.4977,
+    "to_llm": true
+   },
+   {
+    "text": "cómo se llama la capital de perú",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9828,
+    "to_llm": true
+   },
+   {
+    "text": "ayúdame a redactar un correo para mi profesor",
+    "intent": "other",
+    "got": "type_text",
+    "confidence": 0.8779,
+    "to_llm": true
+   },
+   {
+    "text": "qué es más pesado, un kilo de plumas o de hierro",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9327,
+    "to_llm": true
+   },
+   {
+    "text": "por qué suena el trueno",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9237,
+    "to_llm": true
+   },
+   {
+    "text": "cómo se apaga un incendio de aceite",
+    "intent": "other",
+    "got": "power_off",
+    "confidence": 0.7011,
+    "to_llm": true
+   },
+   {
+    "text": "qué es un sistema operativo",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9916,
+    "to_llm": true
+   },
+   {
+    "text": "cuánto mide la torre eiffel",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.4887,
+    "to_llm": true
+   },
+   {
+    "text": "dame nombres para un perro",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.955,
+    "to_llm": true
+   },
+   {
+    "text": "qué música me recomiendas para estudiar",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.7119,
+    "to_llm": true
+   },
+   {
+    "text": "cómo subo de nivel en marvel rivals",
+    "intent": "other",
+    "got": "volume_up",
+    "confidence": 0.9234,
+    "to_llm": false
+   },
+   {
+    "text": "qué significa volumen de ventas",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.7011,
+    "to_llm": true
+   },
+   {
+    "text": "cuándo es buena hora para hacer ejercicio",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.6041,
+    "to_llm": true
+   },
+   {
+    "text": "explícame qué es un puntero",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9949,
+    "to_llm": true
+   },
+   {
+    "text": "cómo hago para recordar mejor las cosas",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9309,
+    "to_llm": true
+   },
+   {
+    "text": "a qué se dedica un ingeniero de datos",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9934,
+    "to_llm": true
+   },
+   {
+    "text": "sabes bailar",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.2931,
+    "to_llm": true
+   },
+   {
+    "text": "me siento cansado hoy",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.707,
+    "to_llm": true
+   },
+   {
+    "text": "quién tiene más mundiales",
+    "intent": "other",
+    "got": "volume_up",
+    "confidence": 0.5447,
+    "to_llm": true
+   },
+   {
+    "text": "para qué sirve el botón de bloqueo de mayúsculas",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9088,
+    "to_llm": true
+   },
+   {
+    "text": "escríbeme un cuento de terror",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.5871,
+    "to_llm": true
+   },
+   {
+    "text": "qué tan lejos está la luna",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.7846,
+    "to_llm": true
+   },
+   {
+    "text": "cómo cierro sesión en gmail desde el celular",
+    "intent": "other",
+    "got": "close_app",
+    "confidence": 0.4755,
+    "to_llm": true
+   },
+   {
+    "text": "cuál fue el clima del jurásico",
+    "intent": "other",
+    "got": "weather",
+    "confidence": 0.6464,
+    "to_llm": true
+   },
+   {
+    "text": "qué pasó con las torres gemelas",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9019,
+    "to_llm": true
+   },
+   {
+    "text": "cuánto es la raíz de ciento cuarenta y cuatro",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9139,
+    "to_llm": true
+   },
+   {
+    "text": "dime un trabalenguas",
+    "intent": "other",
+    "got": "remember",
+    "confidence": 0.4795,
+    "to_llm": true
+   },
+   {
+    "text": "cómo se escribe gigante",
+    "intent": "other",
+    "got": "type_text",
+    "confidence": 0.7725,
+    "to_llm": true
+   },
+   {
+    "text": "qué opinas de mi idea de juego",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9975,
+    "to_llm": true
+   },
+   {
+    "text": "me ayudas a decidir qué estudiar",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.8583,
+    "to_llm": true
+   },
+   {
+    "text": "por qué bostezamos",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9869,
+    "to_llm": true
+   },
+   {
+    "text": "cuál es el sonido más fuerte registrado",
+    "intent": "other",
+    "got": "volume_up",
+    "confidence": 0.8564,
+    "to_llm": true
+   },
+   {
+    "text": "quién pintó la noche estrellada",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9877,
+    "to_llm": true
+   },
+   {
+    "text": "cómo se reinicia un iphone",
+    "intent": "other",
+    "got": "restart",
+    "confidence": 0.9688,
+    "to_llm": false
+   },
+   {
+    "text": "qué es una captura en programación",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9233,
+    "to_llm": true
+   },
+   {
+    "text": "minimízame todo",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.9914,
+    "to_llm": false
+   },
+   {
+    "text": "quiero ver los iconos del escritorio",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.9531,
+    "to_llm": false
+   },
+   {
+    "text": "escóndeme las ventanas",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.9911,
+    "to_llm": false
+   },
+   {
+    "text": "regresa al escritorio",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.9708,
+    "to_llm": false
+   },
+   {
+    "text": "saca todo de la pantalla",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.809,
+    "to_llm": true
+   },
+   {
+    "text": "deja solo el escritorio",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.9933,
+    "to_llm": false
+   },
+   {
+    "text": "bloquéala que salgo",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.9293,
+    "to_llm": false
+   },
+   {
+    "text": "deja bloqueada la compu",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.99,
+    "to_llm": false
+   },
+   {
+    "text": "bloquea la pantalla ya",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.999,
+    "to_llm": false
+   },
+   {
+    "text": "activa el bloqueo",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.9845,
+    "to_llm": false
+   },
+   {
+    "text": "bloquea windows",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.9991,
+    "to_llm": false
+   },
+   {
+    "text": "que nadie use la compu, bloquéala",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.8862,
+    "to_llm": true
+   },
+   {
+    "text": "ponme la compu a descansar",
+    "intent": "sleep_pc",
+    "got": "sleep_pc",
+    "confidence": 0.9966,
+    "to_llm": false
+   },
+   {
+    "text": "activa la suspensión",
+    "intent": "sleep_pc",
+    "got": "sleep_pc",
+    "confidence": 0.9929,
+    "to_llm": false
+   },
+   {
+    "text": "que se duerma la pc",
+    "intent": "sleep_pc",
+    "got": "sleep_pc",
+    "confidence": 0.9879,
+    "to_llm": false
+   },
+   {
+    "text": "pasa a reposo",
+    "intent": "sleep_pc",
+    "got": "sleep_pc",
+    "confidence": 0.4255,
+    "to_llm": true
+   },
+   {
+    "text": "suspéndela",
+    "intent": "sleep_pc",
+    "got": "media_pause",
+    "confidence": 0.742,
+    "to_llm": true
+   },
+   {
+    "text": "mándala a hibernar",
+    "intent": "sleep_pc",
+    "got": "sleep_pc",
+    "confidence": 0.576,
+    "to_llm": true
+   }
+  ]
+ },
+ "bench": {
+  "p50_ms": 2.3,
+  "decisions": [
+   {
+    "text": "sube el volumen",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.9996,
+    "to_llm": false
+   },
+   {
+    "text": "bájale un poco al volumen",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.828,
+    "to_llm": true
+   },
+   {
+    "text": "pon el volumen al treinta",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.9998,
+    "to_llm": false
+   },
+   {
+    "text": "silencia todo",
+    "intent": "mute",
+    "got": "mute",
+    "confidence": 0.997,
+    "to_llm": false
+   },
+   {
+    "text": "siguiente canción",
+    "intent": "media_next",
+    "got": "media_next",
+    "confidence": 0.9997,
+    "to_llm": false
+   },
+   {
+    "text": "vuelve a la canción anterior",
+    "intent": "media_previous",
+    "got": "media_previous",
+    "confidence": 0.9998,
+    "to_llm": false
+   },
+   {
+    "text": "pausa la música",
+    "intent": "media_pause",
+    "got": "media_pause",
+    "confidence": 0.9786,
+    "to_llm": false
+   },
+   {
+    "text": "sigue con la música",
+    "intent": "media_play",
+    "got": "media_play",
+    "confidence": 0.9993,
+    "to_llm": false
+   },
+   {
+    "text": "que suene más fuerte",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.9971,
+    "to_llm": false
+   },
+   {
+    "text": "salta esta canción",
+    "intent": "media_next",
+    "got": "media_next",
+    "confidence": 0.9957,
+    "to_llm": false
+   },
+   {
+    "text": "quita el sonido",
+    "intent": "mute",
+    "got": "mute",
+    "confidence": 0.9865,
+    "to_llm": false
+   },
+   {
+    "text": "pon la música más alto",
+    "intent": "volume_up",
+    "got": "volume_up",
+    "confidence": 0.77,
+    "to_llm": true
+   },
+   {
+    "text": "apaga la música",
+    "intent": "media_pause",
+    "got": "power_off",
+    "confidence": 0.9496,
+    "to_llm": false
+   },
+   {
+    "text": "haz una captura de pantalla",
+    "intent": "screenshot",
+    "got": "screenshot",
+    "confidence": 1.0,
+    "to_llm": false
+   },
+   {
+    "text": "muestra el escritorio",
+    "intent": "show_desktop",
+    "got": "show_desktop",
+    "confidence": 0.9954,
+    "to_llm": false
+   },
+   {
+    "text": "¿qué hora es?",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.998,
+    "to_llm": false
+   },
+   {
+    "text": "¿qué día es hoy?",
+    "intent": "date",
+    "got": "date",
+    "confidence": 0.988,
+    "to_llm": false
+   },
+   {
+    "text": "¿qué hora es, por favor?",
+    "intent": "time",
+    "got": "time",
+    "confidence": 0.9852,
+    "to_llm": false
+   },
+   {
+    "text": "abre Spotify",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.9949,
+    "to_llm": false
+   },
+   {
+    "text": "abre el navegador",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.9463,
+    "to_llm": false
+   },
+   {
+    "text": "abre Visual Studio Code",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.9937,
+    "to_llm": false
+   },
+   {
+    "text": "ábreme Discord",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.9594,
+    "to_llm": false
+   },
+   {
+    "text": "cierra Spotify",
+    "intent": "close_app",
+    "got": "close_app",
+    "confidence": 0.9986,
+    "to_llm": false
+   },
+   {
+    "text": "cierra el bloc de notas",
+    "intent": "close_app",
+    "got": "close_app",
+    "confidence": 0.9983,
+    "to_llm": false
+   },
+   {
+    "text": "abre youtube punto com",
+    "intent": "open_url",
+    "got": "open_url",
+    "confidence": 0.9939,
+    "to_llm": false
+   },
+   {
+    "text": "busca en internet quién ganó el mundial",
+    "intent": "web_search",
+    "got": "web_search",
+    "confidence": 0.9892,
+    "to_llm": false
+   },
+   {
+    "text": "busca el archivo del informe de redes",
+    "intent": "search_files",
+    "got": "search_files",
+    "confidence": 0.8499,
+    "to_llm": true
+   },
+   {
+    "text": "¿cómo está el clima en Panamá?",
+    "intent": "weather",
+    "got": "weather",
+    "confidence": 0.9465,
+    "to_llm": false
+   },
+   {
+    "text": "¿va a llover hoy?",
+    "intent": "weather",
+    "got": "weather",
+    "confidence": 0.9718,
+    "to_llm": false
+   },
+   {
+    "text": "recuerda que mi profesor de redes se llama Luis",
+    "intent": "remember",
+    "got": "remember",
+    "confidence": 0.9701,
+    "to_llm": false
+   },
+   {
+    "text": "recuérdame en diez minutos sacar la comida",
+    "intent": "reminder",
+    "got": "reminder",
+    "confidence": 0.9995,
+    "to_llm": false
+   },
+   {
+    "text": "escribe nos vemos mañana",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9982,
+    "to_llm": false
+   },
+   {
+    "text": "bloquea la computadora",
+    "intent": "lock_pc",
+    "got": "lock_pc",
+    "confidence": 0.9996,
+    "to_llm": false
+   },
+   {
+    "text": "suspende la computadora",
+    "intent": "sleep_pc",
+    "got": "sleep_pc",
+    "confidence": 0.994,
+    "to_llm": false
+   },
+   {
+    "text": "apaga la computadora",
+    "intent": "power_off",
+    "got": "power_off",
+    "confidence": 0.9994,
+    "to_llm": false
+   },
+   {
+    "text": "reinicia la computadora",
+    "intent": "restart",
+    "got": "restart",
+    "confidence": 0.9998,
+    "to_llm": false
+   },
+   {
+    "text": "¿qué ves en la pantalla?",
+    "intent": "look_screen",
+    "got": "look_screen",
+    "confidence": 0.9999,
+    "to_llm": false
+   },
+   {
+    "text": "baja el volumen, porfa",
+    "intent": "volume_down",
+    "got": "volume_down",
+    "confidence": 0.9797,
+    "to_llm": false
+   },
+   {
+    "text": "¿qué tengo que entregar esta semana?",
+    "intent": "agenda",
+    "got": "other",
+    "confidence": 0.4625,
+    "to_llm": true
+   },
+   {
+    "text": "¿cuándo es el parcial de bases de datos?",
+    "intent": "agenda",
+    "got": "other",
+    "confidence": 0.7257,
+    "to_llm": true
+   },
+   {
+    "text": "anota que el parcial de redes es el viernes",
+    "intent": "agenda",
+    "got": "reminder",
+    "confidence": 0.253,
+    "to_llm": true
+   },
+   {
+    "text": "¿qué exámenes tengo este mes?",
+    "intent": "agenda",
+    "got": "date",
+    "confidence": 0.4468,
+    "to_llm": true
+   },
+   {
+    "text": "¿qué dice mi PDF sobre normalización?",
+    "intent": "documents",
+    "got": "remember",
+    "confidence": 0.4873,
+    "to_llm": true
+   },
+   {
+    "text": "busca en mis apuntes qué es una clave foránea",
+    "intent": "documents",
+    "got": "other",
+    "confidence": 0.8793,
+    "to_llm": true
+   },
+   {
+    "text": "¿cómo estás?",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9725,
+    "to_llm": true
+   },
+   {
+    "text": "cuéntame un dato curioso",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.6497,
+    "to_llm": true
+   },
+   {
+    "text": "explícame qué es una red neuronal",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9946,
+    "to_llm": true
+   },
+   {
+    "text": "¿por qué el cielo es azul?",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9988,
+    "to_llm": true
+   },
+   {
+    "text": "¿cómo se apaga un incendio de aceite?",
+    "intent": "other",
+    "got": "power_off",
+    "confidence": 0.6522,
+    "to_llm": true
+   },
+   {
+    "text": "dame una idea para un videojuego corto",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9828,
+    "to_llm": true
+   },
+   {
+    "text": "¿cuánto es quince por ocho?",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9882,
+    "to_llm": true
+   },
+   {
+    "text": "traduce buenos días al inglés",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9596,
+    "to_llm": true
+   },
+   {
+    "text": "¿qué me recomiendas para dormir mejor?",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9382,
+    "to_llm": true
+   },
+   {
+    "text": "abre Spotify y baja el volumen",
+    "intent": "other",
+    "got": "volume_down",
+    "confidence": 0.8624,
+    "to_llm": true
+   },
+   {
+    "text": "abre... Visual Studio Code",
+    "intent": "open_app",
+    "got": "open_app",
+    "confidence": 0.965,
+    "to_llm": false
+   },
+   {
+    "text": "busca en internet... el precio de una tarjeta gráfica",
+    "intent": "web_search",
+    "got": "web_search",
+    "confidence": 0.9642,
+    "to_llm": false
+   },
+   {
+    "text": "pon el volumen... al cincuenta",
+    "intent": "volume_set",
+    "got": "volume_set",
+    "confidence": 0.9997,
+    "to_llm": false
+   },
+   {
+    "text": "cuéntame... qué hace un compilador",
+    "intent": "other",
+    "got": "other",
+    "confidence": 0.9939,
+    "to_llm": true
+   },
+   {
+    "text": "¿cuándo es... el parcial de estadística?",
+    "intent": "agenda",
+    "got": "other",
+    "confidence": 0.4798,
+    "to_llm": true
+   },
+   {
+    "text": "escribe... mañana llego tarde",
+    "intent": "type_text",
+    "got": "type_text",
+    "confidence": 0.9967,
+    "to_llm": false
+   }
+  ]
+ }
+}
