@@ -1,0 +1,27 @@
+name: neo
+
+# Trains with NEO's phrases and saves the decisions on this branch.
+on:
+  push:
+    branches: [neo-eval]
+    paths: ["evals/neo/*.jsonl", "evals/neo/run.py", ".github/workflows/neo.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - run: python evals/neo/run.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evals/neo/result.json
+          git commit -m "Results with NEO's phrases"
+          git push
